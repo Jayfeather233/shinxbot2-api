@@ -1,1 +1,1 @@
-Header files of shinxbot2.
+Header files of [shinxbot2](https://github.com/Jayfeather233/shinxbot2).
