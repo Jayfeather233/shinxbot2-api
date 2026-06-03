@@ -418,6 +418,10 @@ void send_file_private(const bot *p, const userid_t user_id,
 std::string generate_uuid();
 
 /**
- * This function substitutes the CQ:image segment with a local file path, which can be used for uploading files.
+ * This function substitutes the CQ:image segment with a local file path, which
+ * can be used for uploading files.
  */
-std::string substitute_image_segment(bot *p, std::string segment, const fs::path &save_dir = bot_resource_path("download"));
+std::string substitute_image_segment(
+    bot *p, std::string segment,
+    const fs::path &save_dir = bot_resource_path("download"),
+    const std::string &cq_image_segment_template = "[CQ:image,file=file://{},id=40000]");
